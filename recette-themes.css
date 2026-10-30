@@ -53,7 +53,7 @@
 [data-mode="sortie"] .rer-main .transport-name { font-size: 35px; line-height: 1.05; font-weight: 900; color: var(--ink) !important; }
 [data-mode="sortie"] .rer-main .transport-direction { margin-top: 4px; font-size: 18px; color: var(--ink-muted) !important; }
 [data-mode="sortie"] .rer-main-head > div:last-child { display: grid; justify-items: end; gap: 10px; }
-[data-mode="sortie"] .rer-main .status { margin: 0 !important; padding: 0 !important; background: transparent !important; color: var(--ok) !important; font-size: 17px; font-weight: 800; }
+[data-mode="sortie"] .rer-main .status { margin: 0 !important; padding: 0 !important; background: transparent !important; font-size: 17px; font-weight: 800; }
 
 [data-mode="sortie"] .rer-departures { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-md); }
 [data-mode="sortie"] .rer-departure { padding: 20px 22px !important; background: var(--panel-soft) !important; background-image: none !important; border: 1px solid var(--line) !important; border-radius: var(--radius-panel) !important; box-shadow: none !important; }
@@ -88,11 +88,11 @@
 [data-mode="sortie"] .passages b { color: var(--ink); }
 [data-mode="sortie"] .passages.is-empty strong { padding: 0; background: transparent; color: var(--ink-muted) !important; font-size: 22px; }
 [data-mode="sortie"] .passages.is-empty span { display: none; }
-[data-mode="sortie"] .bus-main .route { color: var(--ink-muted) !important; font-size: 14px; }
+[data-mode="sortie"] .bus-main .route { color: var(--ink-muted) !important; font-size: var(--text-xs); }
 
 /* Vélib' : deux stations côte à côte */
 [data-mode="sortie"] .velib-main { display: grid !important; grid-template-columns: 1fr 1fr; gap: 20px; padding: 16px 22px !important; background: var(--panel) !important; border-radius: var(--radius-panel) !important; box-shadow: none !important; }
-[data-mode="sortie"] .velib-station h3 { margin: 0 0 4px; color: var(--accent); font-size: 14px; letter-spacing: .05em; }
+[data-mode="sortie"] .velib-station h3 { margin: 0 0 4px; color: var(--accent); font-size: var(--text-xs); letter-spacing: .05em; }
 [data-mode="sortie"] .velib-numbers { display: flex; align-items: baseline; gap: 8px; margin-top: 6px; }
 [data-mode="sortie"] .velib-numbers strong { color: var(--ink); font-size: 34px; line-height: 1; font-weight: 900; }
 [data-mode="sortie"] .velib-numbers span { color: var(--ink-muted); font-size: 15px; }
@@ -176,7 +176,7 @@
 [data-mode="transition"] .remaining-card span { color: var(--ink-muted) !important; }
 
 /* Aperçu RER : statut en clair, temps séparé de la destination */
-[data-mode="transition"] .rer-preview .status { padding: 0 !important; background: transparent !important; color: var(--ok) !important; font-size: 16px; font-weight: 800; }
+[data-mode="transition"] .rer-preview .status { padding: 0 !important; background: transparent !important; font-size: 16px; font-weight: 800; }
 [data-mode="transition"] .departure-row { column-gap: 22px !important; }
 [data-mode="transition"] .departure-time { padding: 4px 12px 6px !important; }
 
@@ -208,7 +208,7 @@
 [data-theme="dark"] .rail-label { background: var(--panel-soft) !important; box-shadow: inset 4px 0 0 var(--gold) !important; }
 [data-theme="dark"] .rail-label .section-title,
 [data-theme="dark"] .rail-label .section-title.white { color: var(--ink) !important; }
-[data-theme="dark"] .rail-label .status { padding: 0 !important; background: transparent !important; color: var(--ink-muted) !important; }
+[data-theme="dark"] .rail-label .status { padding: 0 !important; background: transparent !important; }
 
 /* Temps sans donnée : texte en retrait qui passe à la ligne, jamais tronqué */
 .rail-time.is-empty,
@@ -284,3 +284,55 @@
 /* Filet de sécurité : fonds d'écran et panneaux en aplat de surface */
 .screen, #app, .workspace { background-image: none !important; }
 .panel, .rer-departure, .alternative-card, .bus-main, .velib-main { background-image: none !important; }
+
+/* ===== Évolution, étape 4 : composants ===== */
+
+/* En-tête : marque | titre aligné à gauche | météo · heure · réunion, séparés par des filets.
+   L'heure domine par la taille, pas par la couleur : le jaune reste au prochain événement. */
+.header { column-gap: 0 !important; }
+.header .page-title { align-self: stretch; display: flex !important; flex-direction: column; justify-content: center; padding: 0 var(--space-xl) !important; border-left: 1px solid var(--line); text-align: left !important; }
+.header .page-title strong { font-size: var(--text-md) !important; font-weight: 800; line-height: 1.1; text-align: left !important; }
+.header .page-title span { margin-top: 6px; color: var(--ink-muted) !important; text-align: left !important; }
+.header .meta { align-self: stretch; height: auto !important; overflow: visible !important; display: flex !important; align-items: center; gap: var(--space-sm); padding: 0 var(--space-lg) !important; border-left: 1px solid var(--line) !important; }
+.header .meta:last-child { padding-right: 0 !important; }
+.header .meta-value { display: block; font-size: var(--text-xl) !important; font-weight: 800; line-height: 1 !important; overflow: visible !important; color: var(--ink) !important; }
+.header .meta-label { display: block; margin-top: 6px; line-height: 1.2 !important; font-size: var(--text-xs) !important; font-weight: 700; color: var(--ink-muted) !important; text-transform: uppercase; }
+.header .meta:nth-child(4) .meta-value { font-size: var(--text-2xl) !important; letter-spacing: -.01em; }
+.header .meta-icon { width: 44px; height: 44px; flex: 0 0 auto; color: var(--ink-muted); }
+.header .meta-icon path:last-child { fill: var(--panel); }
+[data-theme="light"] .header .brand-copy span { color: var(--accent) !important; }
+.header .brand-copy strong { color: var(--ink) !important; }
+
+/* Statut : une seule forme partout. Pastille de couleur + libellé en encre.
+   Pastille pleine = état connu (ok, avertissement) ; anneau vide = source muette. */
+.status { display: inline-flex !important; align-items: center; gap: var(--space-xs) !important; padding: 0 !important; background: transparent !important; border-radius: 0 !important; color: var(--ink) !important; font-size: var(--text-xs) !important; font-weight: 700 !important; }
+.status::before { content: "" !important; display: block !important; width: 12px !important; height: 12px !important; flex: 0 0 auto; border-radius: var(--radius-round) !important; background: var(--ok) !important; box-shadow: none !important; border: 0 !important; }
+.status[data-level="warning"]::before { background: var(--warning) !important; }
+.status[data-level="alert"]::before { background: var(--alert) !important; }
+.status[data-level="unknown"]::before { background: transparent !important; border: 2px solid var(--ink-muted) !important; }
+[data-theme="dark"] .rail-label .status { color: var(--ink) !important; }
+
+/* En attente : même grammaire partout. Anneau vide + texte en retrait, jamais dans la pastille de temps. */
+.rail-time.is-empty,
+.mini-transport .minutes.is-empty,
+.mode-card .minutes.is-empty,
+.alternative-card .alt-time.is-empty,
+.passages.is-empty strong,
+.screen .live-empty {
+  display: inline-flex !important; align-items: center; gap: var(--space-xs);
+  padding: 0 !important; background: transparent !important; border: 0 !important;
+  color: var(--ink-muted) !important; font-size: var(--text-sm) !important; font-weight: 700 !important;
+  line-height: 1.2 !important; letter-spacing: 0 !important; white-space: normal; text-align: left !important;
+}
+.rail-time.is-empty::before,
+.mini-transport .minutes.is-empty::before,
+.mode-card .minutes.is-empty::before,
+.alternative-card .alt-time.is-empty::before,
+.passages.is-empty strong::before,
+.screen .live-empty::before {
+  content: ""; width: 12px; height: 12px; flex: 0 0 auto;
+  border: 2px solid currentColor; border-radius: var(--radius-round); box-sizing: border-box;
+}
+[data-theme="dark"] .rail-time.is-empty,
+[data-theme="dark"] .mini-transport .minutes.is-empty { color: var(--ink-muted) !important; }
+.news-strip-item b { font-size: var(--text-xs) !important; }

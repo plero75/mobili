@@ -435,6 +435,14 @@
     if (codes.some(c => !IV.fresh(health['traffic' + c]))) return 'Information trafic non disponible';
     return 'Aucun message trafic reçu';
   }
+  // Pastille du statut : vert sans message, orange si un message est publié, anneau vide si la source manque.
+  function setTrafficStatus(el, code) {
+    if (!el) return;
+    const label = trafficLabel(code);
+    el.textContent = label;
+    el.classList.remove('green');
+    el.dataset.level = label.includes('publiée') ? 'warning' : label.includes('non disponible') ? 'unknown' : 'ok';
+  }
   function todayEvent() { const today = new Date(); today.setHours(12,0,0,0); return state.events.find(event => today >= event.start && today <= event.end) || null; }
 
   function weatherPlusHTML(compact = false) {
@@ -524,7 +532,8 @@
         q(".meta-label", meta[2]).textContent = "AUJOURD’HUI À PARIS-VINCENNES";
       } else {
         q(".meta-value", meta[2]).textContent = state.meeting ? `RÉUNION ${state.meeting.number}` : "VINCENNES";
-        q(".meta-label", meta[2]).textContent = state.meeting ? `${state.meeting.races.length} COURSES · ${fmtDate(state.meeting.date)}` : "PROGRAMME EN ATTENTE";
+        const meetingToday = state.meeting && sameDay(state.meeting.date, new Date());
+        q(".meta-label", meta[2]).textContent = state.meeting ? `${state.meeting.races.length} COURSES${meetingToday ? " AU PROGRAMME" : ` · ${fmtDate(state.meeting.date)}`}` : "PROGRAMME EN ATTENTE";
       }
     }
     const label = q(".distance-test-label");
@@ -583,7 +592,7 @@
       passengerRailRowHTML("bus", "101", "Joinville-le-Pont", "Bus 101 au pôle RER · 12 min à pied", b101 ? passageLabel(b101) : "Donnée indisponible", "", !b101)
     ].join("");
     const status = q(".transport-rail .status");
-    if (status) { status.textContent = trafficLabel(); status.classList.remove('green'); }
+    setTrafficStatus(status);
   }
 
   function renderMeeting() {
@@ -627,7 +636,7 @@
     const remaining = q(".remaining-schedule");
     if (remaining) remaining.innerHTML = ((state.meeting?.races || []).filter(item => item.date.getTime() >= Date.now()).slice(-2).map(item => `<div class="remaining-card"><strong>C${item.number} · ${fmtTime(item.date)}</strong><span>${esc(item.title)} · ${esc(item.discipline)}</span></div>`).join("") || `<div class="live-empty">Aucune course restante</div>`);
     renderTransportRows(".rer-preview");
-    const rerStatus = q(".rer-preview .status"); if (rerStatus) rerStatus.textContent = trafficLabel('A');
+    setTrafficStatus(q(".rer-preview .status"), 'A');
     const cards = qa(".transition-modes .mode-card");
     if (cards[0]) { q(".minutes", cards[0]).textContent = passageLabel(bus77Atteignable()[0]); q(".minutes", cards[0]).classList.toggle("is-empty", !bus77Atteignable()[0]); q(".sub", cards[0]).textContent = state.bus77[0]?.destination || "Horaires indisponibles"; }
     if (cards[1]) { q(".minutes", cards[1]).textContent = passageLabel(bus101JoinvilleAtteignable()[0]); q(".minutes", cards[1]).classList.toggle("is-empty", !bus101JoinvilleAtteignable()[0]); q(".sub", cards[1]).textContent = `Au pôle RER de Joinville · ${bus101JoinvilleAtteignable()[0]?.destination || "direction non communiquée"}`; }
@@ -645,7 +654,7 @@
       if (h3) h3.textContent = passage ? `Direction ${passage.destination}` : "Destination non communiquée";
       if (p) p.textContent = passage ? (`Atteignable avec environ ${Math.max(0, passage.wait - 14)} min de marge`) : "Aucun passage reçu";
     });
-    const rerStatus = q(".rer-main .status"); if (rerStatus) rerStatus.textContent = trafficLabel('A');
+    setTrafficStatus(q(".rer-main .status"), 'A');
     const stops = q(".stop-line");
     const onward = rerParisAtteignable()[0]?.onward?.slice(0, 5) || [];
     if (stops) stops.innerHTML = onward.length ? onward.map(stop => `<div class="stop"><strong>${esc(stop.name)}</strong><span>${fmtTime(stop.time)}</span></div>`).join("") : `<div class="live-empty">Desserte détaillée momentanément indisponible</div>`;
