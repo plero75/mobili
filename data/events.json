@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T13:50:03.949Z",
+  "updatedAt": "2026-12-04T20:43:51.009Z",
   "source": "https://www.letrot.com/hippodromes/vincennes/7500",
   "events": [
     {
@@ -8,7 +8,7 @@
       "end": "2026-12-06T00:00:00.000Z",
       "summary": "Terroir, musique et spectacle : les régions en fête",
       "url": "https://www.letrot.com/hippodromes/vincennes/7500",
-      "image": "les-hivernales-2026-digital-1920x1080-illustr-6afec143c7d7a508048875.jpg"
+      "image": "les-hivernales-2026-1920x1080-v2-6b11378b0ee04490193308.jpg"
     },
     {
       "title": "Finale du Grand National du Trot",
@@ -19,12 +19,36 @@
       "image": "1920x1080-6af58aaf17667188758015.jpg"
     },
     {
+      "title": "Les hivernales",
+      "start": "2026-12-13T00:00:00.000Z",
+      "end": "2026-12-13T00:00:00.000Z",
+      "summary": "La magie de Noël et le Food Market aux Hivernales",
+      "url": "https://www.letrot.com/hippodromes/vincennes/7500",
+      "image": "les-hivernales-2026-digital-1920x1080-illustr-6b103903634d3566531064.jpg"
+    },
+    {
       "title": "Prix du Bourbonnais - Amérique Races Q2",
       "start": "2026-12-13T00:00:00.000Z",
       "end": "2026-12-13T00:00:00.000Z",
       "summary": "Vivez en grand les Championnats du Monde de Sulky !",
       "url": "https://www.letrot.com/hippodromes/vincennes/7500",
       "image": "1920x1080-6afd830870eec714815626.jpg"
+    },
+    {
+      "title": "Les hivernales",
+      "start": "2026-12-20T00:00:00.000Z",
+      "end": "2026-12-20T00:00:00.000Z",
+      "summary": "La magie de Noël et le Food Market aux Hivernales",
+      "url": "https://www.letrot.com/hippodromes/vincennes/7500",
+      "image": "les-hivernales-2026-digital-1920x1080-illustr-6b1039401d2f4173031264.jpg"
+    },
+    {
+      "title": "Les hivernales",
+      "start": "2026-12-27T00:00:00.000Z",
+      "end": "2026-12-27T00:00:00.000Z",
+      "summary": "Saveurs d’hiver et grands frissons : vos dimanches autrement !",
+      "url": "https://www.letrot.com/hippodromes/vincennes/7500",
+      "image": "les-hivernales-2026-digital-1920x1080-illustr-6b1039c019acf061684388.jpg"
     },
     {
       "title": "Crit. Continental & Px Ténor de Baune-Amérique Races Q3&Q4",
@@ -35,6 +59,14 @@
       "image": "1920x1080-6afd840e6dc30700641239.jpg"
     },
     {
+      "title": "Les hivernales",
+      "start": "2027-01-03T00:00:00.000Z",
+      "end": "2027-01-03T00:00:00.000Z",
+      "summary": "Saveurs d’hiver et grands frissons : vos dimanches autrement !",
+      "url": "https://www.letrot.com/hippodromes/vincennes/7500",
+      "image": "les-hivernales-2026-digital-1920x1080-illustr-6b103a754979d895141199.jpg"
+    },
+    {
       "title": "Prix de Bourgogne - Amérique Races Q5",
       "start": "2027-01-03T00:00:00.000Z",
       "end": "2027-01-03T00:00:00.000Z",
@@ -43,36 +75,28 @@
       "image": "1920x1080-6afd85aeb498f309275762.jpg"
     },
     {
+      "title": "Les hivernales",
+      "start": "2027-01-10T00:00:00.000Z",
+      "end": "2027-01-10T00:00:00.000Z",
+      "summary": "Saveurs d’hiver et grands frissons : vos dimanches autrement !",
+      "url": "https://www.letrot.com/hippodromes/vincennes/7500",
+      "image": "les-hivernales-2026-digital-1920x1080-illustr-6b103aa51e04c199345932.jpg"
+    },
+    {
+      "title": "Les hivernales",
+      "start": "2027-01-17T00:00:00.000Z",
+      "end": "2027-01-17T00:00:00.000Z",
+      "summary": "Saveurs d’hiver et grands frissons : vos dimanches autrement !",
+      "url": "https://www.letrot.com/hippodromes/vincennes/7500",
+      "image": "les-hivernales-2026-digital-1920x1080-illustr-6b103ad36cb57360459341.jpg"
+    },
+    {
       "title": "Prix de Belgique - Amérique Races Q6",
       "start": "2027-01-17T00:00:00.000Z",
       "end": "2027-01-17T00:00:00.000Z",
       "summary": "Vivez en grand les Championnats du Monde de Sulky !",
       "url": "https://www.letrot.com/hippodromes/vincennes/7500",
       "image": "1920x1080-6afd861802d49598936230.jpg"
-    },
-    {
-      "title": "Prix d&#039;Amérique Festival",
-      "start": "2027-01-29T00:00:00.000Z",
-      "end": "2027-01-29T00:00:00.000Z",
-      "summary": "Vivez le fabuleux Prix d&#039;Amérique Legend Race en version XXL ! Un week-end complet de fête et de sport accompagne le championnat du monde.",
-      "url": "https://www.letrot.com/hippodromes/vincennes/7500",
-      "image": "1920x1080-6b0d9b217086c295548253.jpg"
-    },
-    {
-      "title": "Prix d&#039;Amérique Festival",
-      "start": "2027-01-30T00:00:00.000Z",
-      "end": "2027-01-30T00:00:00.000Z",
-      "summary": "Vivez le fabuleux Prix d&#039;Amérique Legend Race en version XXL ! Un week-end complet de fête et de sport accompagne le championnat du monde.",
-      "url": "https://www.letrot.com/hippodromes/vincennes/7500",
-      "image": "1920x1080-6b0d9bc31ce20855407933.jpg"
-    },
-    {
-      "title": "Prix d&#039;Amérique Festival",
-      "start": "2027-01-31T00:00:00.000Z",
-      "end": "2027-01-31T00:00:00.000Z",
-      "summary": "Vivez le fabuleux Prix d&#039;Amérique Legend Race en version XXL ! Un week-end complet de fête et de sport accompagne le championnat du monde.",
-      "url": "https://www.letrot.com/hippodromes/vincennes/7500",
-      "image": "1920x1080-6b0d9bf6a5b07510426469.jpg"
     }
   ],
   "errors": []
