@@ -1,23 +1,7 @@
 {
-  "updatedAt": "2026-12-06T22:45:29.402Z",
+  "updatedAt": "2026-12-07T07:58:19.332Z",
   "source": "https://www.letrot.com/hippodromes/vincennes/7500",
   "events": [
-    {
-      "title": "Les hivernales",
-      "start": "2026-12-06T00:00:00.000Z",
-      "end": "2026-12-06T00:00:00.000Z",
-      "summary": "Terroir, musique et spectacle : les régions en fête",
-      "url": "https://www.letrot.com/hippodromes/vincennes/7500",
-      "image": "les-hivernales-2026-1920x1080-v2-6b11378b0ee04490193308.jpg"
-    },
-    {
-      "title": "Finale du Grand National du Trot",
-      "start": "2026-12-06T00:00:00.000Z",
-      "end": "2026-12-06T00:00:00.000Z",
-      "summary": "Le dénouement tant attendu du fameux circuit !",
-      "url": "https://www.letrot.com/hippodromes/vincennes/7500",
-      "image": "1920x1080-6af58aaf17667188758015.jpg"
-    },
     {
       "title": "Les hivernales",
       "start": "2026-12-13T00:00:00.000Z",
@@ -97,6 +81,22 @@
       "summary": "Vivez en grand les Championnats du Monde de Sulky !",
       "url": "https://www.letrot.com/hippodromes/vincennes/7500",
       "image": "1920x1080-6afd861802d49598936230.jpg"
+    },
+    {
+      "title": "Les hivernales",
+      "start": "2027-01-24T00:00:00.000Z",
+      "end": "2027-01-24T00:00:00.000Z",
+      "summary": "La Folie Douce met le feu : L’ambiance ski à Paris !",
+      "url": "https://www.letrot.com/hippodromes/vincennes/7500",
+      "image": "les-hivernales-2026-digital-1920x1080-illustr-6b103b0defd9f246278617.jpg"
+    },
+    {
+      "title": "Prix d&#039;Amérique Festival",
+      "start": "2027-01-29T00:00:00.000Z",
+      "end": "2027-01-29T00:00:00.000Z",
+      "summary": "Vivez le fabuleux Prix d&#039;Amérique Legend Race en version XXL ! Un week-end complet de fête et de sport accompagne le championnat du monde.",
+      "url": "https://www.letrot.com/hippodromes/vincennes/7500",
+      "image": "1920x1080-6b0d9b217086c295548253.jpg"
     }
   ],
   "errors": []
