@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T10:52:26.015Z",
+  "updatedAt": "2026-12-08T23:29:57.368Z",
   "source": "https://www.letrot.com/hippodromes/vincennes/7500",
   "events": [
     {
@@ -25,6 +25,14 @@
       "summary": "La magie de Noël et le Food Market aux Hivernales",
       "url": "https://www.letrot.com/hippodromes/vincennes/7500",
       "image": "les-hivernales-2026-digital-1920x1080-illustr-6b1039401d2f4173031264.jpg"
+    },
+    {
+      "title": "Px Jag de Bellouet & Bilibili - Cornulier Races Q1 et Q2",
+      "start": "2026-12-20T00:00:00.000Z",
+      "end": "2026-12-20T00:00:00.000Z",
+      "summary": "Vivez les championnats du monde de l&#039;Étrier au coeur de l&#039;action !",
+      "url": "https://www.letrot.com/hippodromes/vincennes/7500",
+      "image": "1920x1080-6b17e2cb87c14524462810.jpg"
     },
     {
       "title": "Les hivernales",
@@ -67,6 +75,14 @@
       "image": "les-hivernales-2026-digital-1920x1080-illustr-6b103aa51e04c199345932.jpg"
     },
     {
+      "title": "Prix du Calvados - Cornulier Races Q3",
+      "start": "2027-01-10T00:00:00.000Z",
+      "end": "2027-01-10T00:00:00.000Z",
+      "summary": "Vivez les championnats du monde de l&#039;Étrier au coeur de l&#039;action !",
+      "url": "https://www.letrot.com/hippodromes/vincennes/7500",
+      "image": "1920x1080-6b17e31ca14cd100874906.jpg"
+    },
+    {
       "title": "Les hivernales",
       "start": "2027-01-17T00:00:00.000Z",
       "end": "2027-01-17T00:00:00.000Z",
@@ -81,22 +97,6 @@
       "summary": "Vivez en grand les Championnats du Monde de Sulky !",
       "url": "https://www.letrot.com/hippodromes/vincennes/7500",
       "image": "1920x1080-6afd861802d49598936230.jpg"
-    },
-    {
-      "title": "Les hivernales",
-      "start": "2027-01-24T00:00:00.000Z",
-      "end": "2027-01-24T00:00:00.000Z",
-      "summary": "La Folie Douce met le feu : L’ambiance ski à Paris !",
-      "url": "https://www.letrot.com/hippodromes/vincennes/7500",
-      "image": "les-hivernales-2026-digital-1920x1080-illustr-6b103b0defd9f246278617.jpg"
-    },
-    {
-      "title": "Prix d&#039;Amérique Festival",
-      "start": "2027-01-29T00:00:00.000Z",
-      "end": "2027-01-29T00:00:00.000Z",
-      "summary": "Vivez le fabuleux Prix d&#039;Amérique Legend Race en version XXL ! Un week-end complet de fête et de sport accompagne le championnat du monde.",
-      "url": "https://www.letrot.com/hippodromes/vincennes/7500",
-      "image": "1920x1080-6b0d9b217086c295548253.jpg"
     }
   ],
   "errors": []
