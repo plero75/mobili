@@ -1,23 +1,7 @@
 {
-  "updatedAt": "2026-12-12T23:59:53.893Z",
+  "updatedAt": "2026-12-14T06:23:13.189Z",
   "source": "https://www.letrot.com/hippodromes/vincennes/7500",
   "events": [
-    {
-      "title": "Les hivernales",
-      "start": "2026-12-13T00:00:00.000Z",
-      "end": "2026-12-13T00:00:00.000Z",
-      "summary": "La magie de Noël et le Food Market aux Hivernales",
-      "url": "https://www.letrot.com/hippodromes/vincennes/7500",
-      "image": "les-hivernales-2026-digital-1920x1080-illustr-6b103903634d3566531064.jpg"
-    },
-    {
-      "title": "Prix du Bourbonnais - Amérique Races Q2",
-      "start": "2026-12-13T00:00:00.000Z",
-      "end": "2026-12-13T00:00:00.000Z",
-      "summary": "Vivez en grand les Championnats du Monde de Sulky !",
-      "url": "https://www.letrot.com/hippodromes/vincennes/7500",
-      "image": "1920x1080-6afd830870eec714815626.jpg"
-    },
     {
       "title": "Les hivernales",
       "start": "2026-12-20T00:00:00.000Z",
@@ -97,6 +81,22 @@
       "summary": "Vivez en grand les Championnats du Monde de Sulky !",
       "url": "https://www.letrot.com/hippodromes/vincennes/7500",
       "image": "1920x1080-6afd861802d49598936230.jpg"
+    },
+    {
+      "title": "Les hivernales",
+      "start": "2027-01-24T00:00:00.000Z",
+      "end": "2027-01-24T00:00:00.000Z",
+      "summary": "La Folie Douce met le feu : L’ambiance ski à Paris !",
+      "url": "https://www.letrot.com/hippodromes/vincennes/7500",
+      "image": "les-hivernales-2026-digital-1920x1080-illustr-6b103b0defd9f246278617.jpg"
+    },
+    {
+      "title": "Prix de Cornulier",
+      "start": "2027-01-24T00:00:00.000Z",
+      "end": "2027-01-24T00:00:00.000Z",
+      "summary": "Qui sera sacré champion du monde de l&#039;Étrier ?",
+      "url": "https://www.letrot.com/hippodromes/vincennes/7500",
+      "image": "1920x1080-6b17e35a7af18434423741.jpg"
     }
   ],
   "errors": []
