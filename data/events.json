@@ -1,23 +1,7 @@
 {
-  "updatedAt": "2026-12-20T19:59:37.032Z",
+  "updatedAt": "2026-12-20T23:28:20.432Z",
   "source": "https://www.letrot.com/hippodromes/vincennes/7500",
   "events": [
-    {
-      "title": "Les hivernales",
-      "start": "2026-12-20T00:00:00.000Z",
-      "end": "2026-12-20T00:00:00.000Z",
-      "summary": "La magie de Noël et le Food Market aux Hivernales",
-      "url": "https://www.letrot.com/hippodromes/vincennes/7500",
-      "image": "les-hivernales-2026-digital-1920x1080-illustr-6b1039401d2f4173031264.jpg"
-    },
-    {
-      "title": "Px Jag de Bellouet & Bilibili - Cornulier Races Q1 et Q2",
-      "start": "2026-12-20T00:00:00.000Z",
-      "end": "2026-12-20T00:00:00.000Z",
-      "summary": "Vivez les championnats du monde de l&#039;Étrier au coeur de l&#039;action !",
-      "url": "https://www.letrot.com/hippodromes/vincennes/7500",
-      "image": "1920x1080-6b17e2cb87c14524462810.jpg"
-    },
     {
       "title": "Les hivernales",
       "start": "2026-12-27T00:00:00.000Z",
@@ -97,6 +81,22 @@
       "summary": "Qui sera sacré champion du monde de l&#039;Étrier ?",
       "url": "https://www.letrot.com/hippodromes/vincennes/7500",
       "image": "1920x1080-6b17e35a7af18434423741.jpg"
+    },
+    {
+      "title": "La Folie Douce débarque à Paris-Vincennes",
+      "start": "2027-01-24T00:00:00.000Z",
+      "end": "2027-01-24T00:00:00.000Z",
+      "summary": "Courses au plus haut niveau (Prix de Cornulier), cabaret, musique, shows et ambiance ski !",
+      "url": "https://www.letrot.com/hippodromes/vincennes/7500",
+      "image": "1920x1080-6b23fe6b9a085081806365.jpg"
+    },
+    {
+      "title": "Prix d&#039;Amérique Festival",
+      "start": "2027-01-29T00:00:00.000Z",
+      "end": "2027-01-29T00:00:00.000Z",
+      "summary": "Vivez le fabuleux Prix d&#039;Amérique Legend Race en version XXL ! Un week-end complet de fête et de sport accompagne le championnat du monde.",
+      "url": "https://www.letrot.com/hippodromes/vincennes/7500",
+      "image": "1920x1080-6b0d9b217086c295548253.jpg"
     }
   ],
   "errors": []
