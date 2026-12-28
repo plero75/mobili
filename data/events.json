@@ -1,23 +1,7 @@
 {
-  "updatedAt": "2026-12-27T20:37:44.619Z",
+  "updatedAt": "2026-12-28T06:12:34.138Z",
   "source": "https://www.letrot.com/hippodromes/vincennes/7500",
   "events": [
-    {
-      "title": "Les hivernales",
-      "start": "2026-12-27T00:00:00.000Z",
-      "end": "2026-12-27T00:00:00.000Z",
-      "summary": "Saveurs d’hiver et grands frissons : vos dimanches autrement !",
-      "url": "https://www.letrot.com/hippodromes/vincennes/7500",
-      "image": "les-hivernales-2026-digital-1920x1080-illustr-6b1039c019acf061684388.jpg"
-    },
-    {
-      "title": "Crit. Continental & Px Ténor de Baune-Amérique Races Q3&Q4",
-      "start": "2026-12-27T00:00:00.000Z",
-      "end": "2026-12-27T00:00:00.000Z",
-      "summary": "Vivez en grand les Championnats du Monde de Sulky !",
-      "url": "https://www.letrot.com/hippodromes/vincennes/7500",
-      "image": "1920x1080-6afd840e6dc30700641239.jpg"
-    },
     {
       "title": "Les hivernales",
       "start": "2027-01-03T00:00:00.000Z",
@@ -97,6 +81,22 @@
       "summary": "Vivez le fabuleux Prix d&#039;Amérique Legend Race en version XXL ! Un week-end complet de fête et de sport accompagne le championnat du monde.",
       "url": "https://www.letrot.com/hippodromes/vincennes/7500",
       "image": "1920x1080-6b0d9b217086c295548253.jpg"
+    },
+    {
+      "title": "Prix d&#039;Amérique Festival",
+      "start": "2027-01-30T00:00:00.000Z",
+      "end": "2027-01-30T00:00:00.000Z",
+      "summary": "Vivez le fabuleux Prix d&#039;Amérique Legend Race en version XXL ! Un week-end complet de fête et de sport accompagne le championnat du monde.",
+      "url": "https://www.letrot.com/hippodromes/vincennes/7500",
+      "image": "1920x1080-6b0d9bc31ce20855407933.jpg"
+    },
+    {
+      "title": "Prix d&#039;Amérique Festival",
+      "start": "2027-01-31T00:00:00.000Z",
+      "end": "2027-01-31T00:00:00.000Z",
+      "summary": "Vivez le fabuleux Prix d&#039;Amérique Legend Race en version XXL ! Un week-end complet de fête et de sport accompagne le championnat du monde.",
+      "url": "https://www.letrot.com/hippodromes/vincennes/7500",
+      "image": "1920x1080-6b0d9bf6a5b07510426469.jpg"
     }
   ],
   "errors": []
